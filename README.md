@@ -19,4 +19,4 @@ This project demonstrates an interactive and responsive landing page with:
 
 ## Author
 
-Your Name
+AMARAWADHI SRI LAKSHMI
